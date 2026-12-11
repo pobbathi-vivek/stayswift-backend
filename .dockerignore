@@ -1,0 +1,6 @@
+target
+.git
+.idea
+.github
+.env
+src/main/resources/application-dev.properties
