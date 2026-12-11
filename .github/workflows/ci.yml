@@ -14,7 +14,7 @@ jobs:
         image: postgres:16
         env:
           POSTGRES_DB: stayswift_db
-          POSTGRES_USER: postgres
+          POSTGRES_USER: stayswift_user
           POSTGRES_PASSWORD: testpassword
         ports:
           - 5432:5432
